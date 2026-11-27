@@ -6,7 +6,7 @@
 - **Members:** Rishabh Jain, Raajvir Deora, Sagar Seth, Rajnandini Chauhan, Piyush Singh
 
 ## Problem Statement
-- [Automatic Attendance System](https://github.com/RISHABH12005/SIH25)
+- [Automatic Attendance System](https://github.com/RISHABH12005/SIH)
 
 ## Presentation
 - [JUETHack](https://drive.google.com/file/d/1-EkWRWSOdTePtkamwvgRtAcSk-_s-QO-/view)
