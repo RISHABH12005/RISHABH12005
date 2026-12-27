@@ -6,5 +6,5 @@
 
 ## Project
 - [Github](https://github.com/RISHABH12005/FOSSEE-OSHW-Hackathon)
-- [Report](https://drive.google.com/file/d/1x8Uol9Afv7ritJcgJtwiMshXJpNBAqeW/view?usp=sharing)
-- [Video](https://drive.google.com/file/d/1u1i36htpkk-EvShA8MiAmEx31UyfSyzn/view?usp=drive_link)
+- [Report](https://github.com/RISHABH12005/FOSSEE-OSHW-Hackathon/blob/main/Report/Report-LMS.pdf)
+- [Video](https://youtu.be/kuSZj3ih_E0)
