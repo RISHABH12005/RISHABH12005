@@ -9,5 +9,5 @@
 - [Finalist Announcement PS1](https://arm-education.github.io/Arm-Developer-Labs/Challenge_Page.html)
 - [GitHub](https://github.com/RISHABH12005/Bharat-AI-SoC/tree/main)
 - [Report](https://github.com/RISHABH12005/Bharat-AI-SoC/blob/main/Doc/Report.pdf)
-- [Video](https://www.youtube.com/watch?v=ryDRLKcCcr8)
+- [Video](https://youtu.be/U36KKQYhnZU)
 - [Slide](https://github.com/RISHABH12005/Bharat-AI-SoC/blob/main/Doc/Slide.pdf)
