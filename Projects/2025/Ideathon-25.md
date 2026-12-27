@@ -6,8 +6,8 @@
 - **Members:** Sagar Seth, Siddhant Vashisth
 
 ## Project
-- [Documentation](https://drive.google.com/file/d/1mpX0rp3fOHY-sfb0Rhgvdsz6skg4wsOL/view?usp=drive_link)
-- [Prototype](https://drive.google.com/file/d/1FoeUGYo0gPQQ7hzIOS72E_aX9h2rN_Oi/view?usp=drive_link)
+- [Documentation](https://github.com/RISHABH12005/LMS/blob/main/Doc/2025/Ideathon/PDF/LMS.pdf)
+- [Prototype](https://youtu.be/LwxY2EQF_1k)
 - [Repository](https://github.com/RISHABH12005/LMS)
 
 ## LinkedIn Posts
